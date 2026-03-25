@@ -1,0 +1,79 @@
+
+.profile-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: solid 6px #abeaf7;
+}
+.index-description{
+    margin-top: 10px;
+    background-color: #abeaf7;
+}
+
+.hero{
+    width: 100%;
+    background-image: url(./heroImage.png);
+    height: 80vh;
+     background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-content{
+    color: #d0f549;
+}
+body{
+    background: #d0f549;
+background: linear-gradient(0deg,rgba(208, 245, 73, 1) 0%, #84e2f5 100%);
+}
+.text-center.col-sm-8{
+    background-color: #caeef6;
+    border-radius: 40px;
+    padding: 40px;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+.custom-box {
+    padding: 10px;
+    background-color: #abeaf7;
+    border-radius: 10px;
+}
+
+.year-box{
+    padding: 10px;
+    background-color: #abeaf7;
+    border-radius: 10px;
+    
+}
+section ul{
+    background-color: #abeaf7;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 20px;
+    line-height: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.card-body{
+    background-color: #abeaf7;
+    margin: 20px 20px 20px 20px;
+    border-radius: 30px;
+}
+
+.projects-page .card-img-top{
+margin-top: 10px;
+width: 300px;
+height: 250px;
+border: solid 6px #abeaf7;
+border-radius: 20px;
+}
+
+footer{
+    background-color: transparent;
+    padding: 15px;
+    font-weight: 500;
+}
